@@ -66,4 +66,4 @@ An Airbnb-inspired property rental web application where users can explore, crea
 
 🔗 Project Repository
 
-GitHub: https://github.com/anishapawar9696/Airbnb-MERN-Project/new/main
+GitHub: https://github.com/anishapawar9696/Airbnb-MERN-Project
